@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AVJ Belgium Insurance — Safety For Better Tomorrow</title>
+  <meta name="description" content="AVJ Belgium Insurance Company — Reliable insurance solutions for assets, property, and business in Belgium." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .lang-hidden { display: none; }
+    .logo-img { max-height: 64px; }
+    .cover-img { width: 100%; height: auto; border-radius: 8px; object-fit: cover; }
+    .section-img { width: 100%; border-radius: 8px; object-fit: cover; margin-top: 1rem; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 leading-relaxed">
+  <header class="bg-white shadow">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <img src="assets/insurance logo.png" alt="AVJ Belgium Insurance Logo" class="logo-img object-contain" />
+        <div>
+          <h1 class="text-xl font-semibold">AVJ Belgium Insurance Company</h1>
+          <p class="text-sm text-gray-600">Safety For Better Tomorrow</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="text-sm text-gray-600 hidden md:block">Avenue Louise 65, 1050 Brussels, Belgium</div>
+        <div class="flex items-center gap-2">
+          <button id="btn-en" class="px-3 py-1 border rounded bg-blue-600 text-white text-sm">EN</button>
+          <button id="btn-nl" class="px-3 py-1 border rounded text-sm">NL</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-6 py-10">
+    <!-- HERO -->
+    <section id="hero-en" class="lang-block">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-3xl font-bold mb-3">Protecting What Matters Most</h2>
+          <p class="text-gray-700 mb-6">Reliable insurance solutions for your assets, property, and future. Tailored coverage with transparent terms and dedicated support.</p>
+          <a href="#quote" class="inline-block px-6 py-3 bg-blue-600 text-white rounded">Get a Quote</a>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1573164574394-2b6fcf5b9b69?auto=format&fit=crop&w=1200&q=80" alt="Business Office Skyline" class="cover-img" />
+          <div class="bg-white rounded-lg p-6 shadow mt-6">
+            <h3 class="font-semibold mb-3">Quick Quote</h3>
+            <form id="quick-quote-en" action="FORM_ENDPOINT" method="POST" class="space-y-3">
+              <input type="hidden" name="_subject" value="New Quote Request - AVJ Belgium" />
+              <input name="name" required class="w-full border px-3 py-2 rounded" placeholder="Full name" />
+              <input name="email" type="email" required class="w-full border px-3 py-2 rounded" placeholder="Email" />
+              <input name="phone" class="w-full border px-3 py-2 rounded" placeholder="Phone number" />
+              <select name="type" class="w-full border px-3 py-2 rounded">
+                <option>Property</option>
+                <option>Asset</option>
+                <option>Business</option>
+                <option>Liability</option>
+                <option>Other</option>
+              </select>
+              <textarea name="message" rows="3" class="w-full border px-3 py-2 rounded" placeholder="Additional details (optional)"></textarea>
+              <div class="flex gap-2">
+                <button type="submit" class="px-4 py-2 bg-blue-600 text-white rounded">Submit</button>
+                <button type="reset" class="px-4 py-2 border rounded">Reset</button>
+              </div>
+            </form>
+            <p class="text-xs text-gray-500 mt-2">We respect your privacy. By submitting this form you agree to our Privacy Policy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="mt-12 bg-white rounded-lg p-6 shadow">
+      <div class="grid md:grid-cols-2 gap-6">
+        <div>
+          <h3 class="text-2xl font-semibold mb-3 lang-en">About Us</h3>
+          <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=800&q=80" alt="Team Photo" class="section-img" />
+          <p class="text-gray-700 mt-3 lang-en">At <strong>AVJ Belgium Insurance Company</strong>, we are dedicated to safeguarding the future of individuals, families, and businesses across Belgium. With a commitment to trust, transparency, and innovation, we provide tailored insurance solutions that bring peace of mind in uncertain times.</p>
+          <ul class="mt-4 space-y-2 text-sm text-gray-700">
+            <li>Our Mission: To deliver secure, affordable, and comprehensive insurance solutions that protect what matters most.</li>
+            <li>Our Vision: To be Belgium’s most trusted name in insurance, built on integrity and customer satisfaction.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-2xl font-semibold mb-3 lang-en">Why Choose Us</h3>
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Handshake" class="section-img" />
+          <ul class="list-disc pl-5 space-y-2 text-gray-700 mt-3">
+            <li>Personalized policies tailored to your needs.</li>
+            <li>Transparent pricing with no hidden fees.</li>
+            <li>Dedicated claims support and fast response times.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="mt-12 bg-white rounded-lg p-6 shadow">
+      <h3 class="text-2xl font-semibold mb-6 text-center">Our Services</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Home Insurance -->
+        <div class="bg-gray-50 rounded-lg p-4 shadow">
+          <img src="https://images.unsplash.com/photo-1560185008-5cfb97f36f09?auto=format&fit=crop&w=800&q=80" 
+               alt="Family Home Insurance" class="section-img" />
+          <h4 class="mt-3 font-semibold text-lg">Home Insurance</h4>
+          <p class="text-sm text-gray-700 mt-2">Protect your family home against risks including fire, theft, and natural disasters.</p>
+        </div>
+
+        <!-- Family Protection -->
+        <div class="bg-gray-50 rounded-lg p-4 shadow">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" 
+               alt="Family Protection" class="section-img" />
+          <h4 class="mt-3 font-semibold text-lg">Family Protection</h4>
+          <p class="text-sm text-gray-700 mt-2">Comprehensive life and health insurance plans to safeguard your loved ones.</p>
+        </div>
+
+        <!-- Business Insurance -->
+        <div class="bg-gray-50 rounded-lg p-4 shadow">
+          <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80" 
+               alt="Business Insurance" class="section-img" />
+          <h4 class="mt-3 font-semibold text-lg">Business Insurance</h4>
+          <p class="text-sm text-gray-700 mt-2">Customized policies to protect your business assets and ensure continuity.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="mt-8 bg-white rounded-lg p-6 shadow">
+      <h3 class="text-xl font-semibold mb-3">Testimonials</h3>
+      <blockquote class="text-sm text-gray-700">“AVJ Belgium gave me confidence knowing my home is protected. Excellent service!” — <em>Maria, Brussels</em></blockquote>
+      <blockquote class="text-sm text-gray-700 mt-3">“Professional, friendly, and reliable. I highly recommend AVJ Belgium Insurance!” — <em>Johan, Antwerp</em></blockquote>
+    </section>
+  </main>
+
+  <footer class="bg-white mt-10 py-6">
+    <div class="container mx-auto px-6 text-center text-sm text-gray-600">
+      <p>© 1949 AVJ Belgium Insurance Company — Safety For Better Tomorrow</p>
+      <p class="mt-2">Address: Avenue Louise 65, 1050 Brussels, Belgium • Email: <a href="mailto:avjbelgium@consultant.com" class="text-blue-600">avjbelgium@consultant.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
